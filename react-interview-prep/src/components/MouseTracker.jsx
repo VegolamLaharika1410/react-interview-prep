@@ -14,10 +14,10 @@ export const MouseTracker = ({track}) => {
         window.addEventListener("mousemove",handleMouseMove);
         console.log(`now tracking ${track.toUpperCase()} cordinate`);
         
-        // return ()=>{
-        //     window.removeEventListener("mousemove",handleMouseMove);
-        // console.log(`now tracking ${track.toUpperCase()} cordinate`);
-        //     }
+        return ()=>{
+            window.removeEventListener("mousemove",handleMouseMove);
+        console.log(`now tracking ${track.toUpperCase()} cordinate`);
+            }
 
     },[track])
   return (

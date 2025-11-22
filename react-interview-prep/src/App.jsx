@@ -2,6 +2,7 @@ import { useState } from 'react'
 import './App.css'
 import { Timer } from './components/Timer'
 import { MouseTracker } from './components/MouseTracker';
+import Welcome from './components/Welcome';
 
 function App() {
   const [showTimer,setShowTimer]=useState(false);
@@ -13,10 +14,12 @@ function App() {
         {showTimer?"stopTimer":"startTimer"}
       </button>
       {showTimer && <Timer/>} */}
-      <button onClick={()=>setTrack(track==="x"?"y":"x")}>
+      {/* <button onClick={()=>setTrack(track==="x"?"y":"x")}>
         Toggle Tracking ({track==="x"?"Y":"X"})
       </button>
-      <MouseTracker track={track}/>
+      <MouseTracker track={track}/> */}
+      
+      <Welcome/>
     </>
   )
 }
